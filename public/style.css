@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #e9e6e6;
+    color: #333;
+    padding: 30px 15px;
+}
+
+.cv-container {
+    max-width: 1000px;
+    min-height: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 35% 65%;
+    background: white;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.15);
+}
+
+.sidebar {
+    background: #A99F9F;
+    color: white;
+    padding: 35px 25px;
+}
+
+.profile-image {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.profile-image img {
+    width: 190px;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid white;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+}
+
+.sidebar h1 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.job-title {
+    text-align: center;
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+}
+
+.side-section {
+    background: #D7B6B6;
+    color: #333;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+.side-section h3 {
+    background: #776B77;
+    color: white;
+    padding: 10px;
+    margin: -15px -15px 15px;
+    border-radius: 5px 5px 0 0;
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+
+.side-section p {
+    margin-bottom: 10px;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.content {
+    padding: 45px 35px;
+}
+
+.main-section {
+    margin-bottom: 35px;
+}
+
+.main-section h2 {
+    background: #D7B6B6;
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    border-left: 6px solid #776B77;
+    font-size: 20px;
+    letter-spacing: 1px;
+}
+
+.main-section h3 {
+    color: #776B77;
+    margin-top: 18px;
+    margin-bottom: 6px;
+    font-size: 17px;
+}
+
+.main-section p {
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+@media (max-width: 650px) {
+    body {
+        padding: 0;
+    }
+
+    .cv-container {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        padding: 30px 20px;
+    }
+
+    .content {
+        padding: 30px 20px;
+    }
+}

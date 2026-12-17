@@ -1,0 +1,20 @@
+
+{
+  "nimi": "Aldan",
+  "perekonnanimi": "Leppik",
+  "vanus": 20,
+  "email": "aldan.arthur.leppik@tktk.ee",
+  "amet": "MASINAEHITUSE TUDENG",
+  "asukoht": "Tallinn, Eesti",
+  "oskused": [
+    "Meeskonnatöö",
+    "Suhtlemisoskus",
+    "Probleemide lahendamine",
+    "IT-alased teadmised",
+    "Tehniline taip"
+  ],
+  "keeled": [
+    "Eesti keel – emakeel",
+    "Inglise keel – C1"
+  ]
+}
